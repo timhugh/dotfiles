@@ -1,6 +1,5 @@
 vim.g.mapleader = ","
 
-vim.keymap.set("n", "<leader>L", "<cmd>:Lazy<cr>")
 vim.keymap.set("n", "<leader>M", "<cmd>:Mason<cr>")
 
 vim.keymap.set("n", "<c-->", "<cmd>:split<cr>")
