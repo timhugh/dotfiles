@@ -29,6 +29,7 @@ require('lazyload').on_vim_enter(function()
       'clangd',
       'cmake',
       'cssls',
+      'docker_language_server',
       'golangci_lint_ls',
       'gopls',
       'html',
