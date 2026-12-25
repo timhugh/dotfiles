@@ -85,6 +85,10 @@ require('lazyload').on_vim_enter(function()
 
   require('mason-update-all').setup()
 
+  vim.lsp.codelens.enable(true)
+
+  vim.keymap.set("n", "gl", vim.lsp.codelens.run, { desc = "LSP CodeLens Action" })
+
   vim.keymap.set("n", "grf", function()
     vim.lsp.buf.format { async = true }
   end, { desc = "LSP Format Document" })
